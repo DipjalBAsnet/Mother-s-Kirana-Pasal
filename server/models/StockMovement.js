@@ -23,6 +23,11 @@ const stockMovementSchema = new mongoose.Schema(
       trim: true,
       default: '',
     },
+    saleId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Sale',
+      default: null,
+    },
     shopId: {
       type: mongoose.Schema.Types.ObjectId,
       required: true,

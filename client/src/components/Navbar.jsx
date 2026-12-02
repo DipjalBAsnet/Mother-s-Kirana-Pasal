@@ -27,7 +27,17 @@ export default function Navbar() {
             </div>
           </Link>
 
-          <nav className="hidden sm:flex items-center gap-2 ml-2">
+          <nav className="flex items-center gap-1.5 ml-2">
+            <Link
+              to="/sell"
+              className={`px-3.5 py-1.5 rounded-lg text-sm font-semibold transition-colors ${
+                isActive('/sell')
+                  ? 'bg-amber-400 text-emerald-950 shadow-sm'
+                  : 'text-emerald-100 hover:bg-white/10'
+              }`}
+            >
+              Sell (POS)
+            </Link>
             <Link
               to="/products"
               className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors ${
